@@ -1,0 +1,2 @@
+rootProject.name = "TermuxGuard"
+include ':app'
